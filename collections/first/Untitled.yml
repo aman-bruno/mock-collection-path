@@ -1,0 +1,40 @@
+info:
+  name: Untitled
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://echo.usebruno.com
+  body:
+    type: json
+    data: |-
+      {
+        "name":"aman"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: example
+    request:
+      url: http://echo.usebruno.com
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "name":"aman"
+          }
+    response:
+      status: 200
+      statusText: OK
+      body:
+        type: text
+        data: ""

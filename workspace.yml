@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "mock collection path"
+  type: workspace
+
+collections:
+  - name: "first"
+    path: "collections/first"
+
+specs:
+
+docs: ''
