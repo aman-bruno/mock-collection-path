@@ -1,0 +1,28 @@
+mockserver: 2.0.0
+
+info:
+  name: first api spec mock
+  type: mock
+config:
+  port: 4001
+  source:
+    type: openapi
+    path: C:\Users\bruno-aman\Documents\bruno\mock collection path\apispec\firstapi.yaml
+
+routes:
+  - info:
+      name: Untitled
+      type: http
+    http:
+      request:
+        method: POST
+        url: /
+      response:
+        status: 200
+        statusText: OK
+        headers:
+          - name: Content-Type
+            value: application/json
+        body:
+          type: json
+          data: "{}"

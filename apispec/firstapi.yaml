@@ -1,0 +1,37 @@
+openapi: 3.0.0
+info:
+  title: firstapi
+  version: 1.0.0
+paths:
+  /:
+    post:
+      summary: Untitled
+      operationId: >-
+        c_users_bruno-aman_documents_bruno_mock_collection_path_collections_first_untitled_yml
+      description: ''
+      responses:
+        '200':
+          description: OK
+      requestBody:
+        $ref: '#/components/requestBodies/untitled'
+      servers:
+        - url: http://echo.usebruno.com
+servers: []
+components:
+  schemas:
+    untitled:
+      type: object
+      properties:
+        name:
+          type: string
+      example:
+        name: aman
+  requestBodies:
+    untitled:
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/untitled'
+      description: ''
+      required: true
+  securitySchemes: {}

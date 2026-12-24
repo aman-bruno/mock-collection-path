@@ -8,5 +8,7 @@ collections:
     path: "collections/first"
 
 specs:
+  - name: "firstapi"
+    path: "apispec/firstapi.yaml"
 
 docs: ''
